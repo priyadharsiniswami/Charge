@@ -1,0 +1,14 @@
+C:\Users\Priya Dharsini\Charge\bin\Debug\net9.0\Charge.exe
+C:\Users\Priya Dharsini\Charge\bin\Debug\net9.0\Charge.deps.json
+C:\Users\Priya Dharsini\Charge\bin\Debug\net9.0\Charge.runtimeconfig.json
+C:\Users\Priya Dharsini\Charge\bin\Debug\net9.0\Charge.dll
+C:\Users\Priya Dharsini\Charge\bin\Debug\net9.0\Charge.pdb
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\Charge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\Charge.AssemblyInfoInputs.cache
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\Charge.AssemblyInfo.cs
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\Charge.csproj.CoreCompileInputs.cache
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\Charge.dll
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\refint\Charge.dll
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\Charge.pdb
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\Charge.genruntimeconfig.cache
+C:\Users\Priya Dharsini\Charge\obj\Debug\net9.0\ref\Charge.dll
